@@ -18,13 +18,13 @@
 
           cmake
           gnumake
-          gcc
           gdb
           qtcreator
+          bear
         ];
-
         # Fixes the linking issue for CMake
-        QT_PLUGIN_PATH = "${pkgs.qt6.qtbase}/lib/qt-6/plugins";
+        #LD_LIBRARY_PATH = "$NIX_LD_LIBRARY_PATH";
+        #QT_PLUGIN_PATH = "${pkgs.qt6.qtbase}/lib/qt-6/plugins";
       };
     };
 }
