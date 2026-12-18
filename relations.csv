@@ -1,0 +1,45 @@
+id_a,id_b,weight,reason
+1,5,2,drama klasik era 1994
+1,18,1,drama tentang tekad
+2,9,3,mafia;gangster
+2,4,2,kriminal
+9,4,2,gangster
+3,19,3,crime;psychological;Gotham
+3,20,2,superhero
+3,6,2,sutradara Nolan
+6,10,3,sutradara Nolan;sci-fi
+6,17,3,Nolan;twist
+6,8,3,realitas;mind
+8,24,3,dystopia;identity
+8,23,2,dystopia
+10,24,2,sci-fi
+10,20,2,time
+7,19,3,identity;psychological
+7,11,3,sutradara Fincher;twist
+11,12,3,serial-killer
+11,26,2,detective;dark
+12,26,2,psychological
+26,17,2,twist
+26,6,1,mind
+14,25,3,twist;thriller sosial
+14,30,2,family;kelas
+25,19,1,psychological
+30,11,1,detective
+30,26,2,detective;mystery
+27,25,2,horor
+13,22,2,fantasy;animasi
+13,15,2,coming-of-age
+15,22,2,family;animasi
+15,21,3,animasi;family
+21,22,3,Pixar;family
+28,18,3,sutradara Chazelle;music
+28,29,2,romance
+28,22,1,music
+29,5,1,sejarah;cinta
+16,23,2,action;survival
+16,3,1,action
+20,23,1,action
+5,29,1,history
+17,3,1,Nolan
+24,19,1,identity
+18,19,1,obsesi

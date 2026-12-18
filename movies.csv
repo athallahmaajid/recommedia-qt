@@ -1,0 +1,31 @@
+id,title,year,genre,duration,rating,director,tags
+1,The Shawshank Redemption,1994,Drama,142,9.3,Frank Darabont,prison;hope;friendship
+2,The Godfather,1972,Crime,175,9.2,Francis Ford Coppola,mafia;family;power
+3,The Dark Knight,2008,Action,152,9.0,Christopher Nolan,superhero;crime;vigilante
+4,Pulp Fiction,1994,Crime,154,8.9,Quentin Tarantino,gangster;nonlinear;violence
+5,Forrest Gump,1994,Drama,142,8.8,Robert Zemeckis,history;love;journey
+6,Inception,2010,SciFi,148,8.8,Christopher Nolan,dreams;heist;mind
+7,Fight Club,1999,Drama,139,8.8,David Fincher,identity;anarchy;twist
+8,The Matrix,1999,SciFi,136,8.7,Lana Wachowski,simulation;dystopia;hacker
+9,Goodfellas,1990,Crime,145,8.7,Martin Scorsese,mafia;gangster;rise-fall
+10,Interstellar,2014,SciFi,169,8.7,Christopher Nolan,space;time;family
+11,Se7en,1995,Thriller,127,8.6,David Fincher,serial-killer;detective;dark
+12,The Silence of the Lambs,1991,Thriller,118,8.6,Jonathan Demme,serial-killer;fbi;psychological
+13,Spirited Away,2001,Animation,125,8.6,Hayao Miyazaki,fantasy;coming-of-age;spirit
+14,Parasite,2019,Thriller,132,8.5,Bong Joon-ho,class;twist;family
+15,The Lion King,1994,Animation,88,8.5,Roger Allers,family;coming-of-age;kingdom
+16,Gladiator,2000,Action,155,8.5,Ridley Scott,rome;revenge;warrior
+17,The Prestige,2006,Mystery,130,8.5,Christopher Nolan,magic;rivalry;twist
+18,Whiplash,2014,Drama,106,8.5,Damien Chazelle,music;obsession;mentor
+19,Joker,2019,Drama,122,8.4,Todd Phillips,psychological;crime;identity
+20,Avengers: Endgame,2019,Action,181,8.4,Anthony Russo,superhero;time;team
+21,Toy Story,1995,Animation,81,8.3,John Lasseter,toys;friendship;family
+22,Coco,2017,Animation,105,8.4,Lee Unkrich,family;music;afterlife
+23,Mad Max: Fury Road,2015,Action,120,8.1,George Miller,dystopia;chase;survival
+24,Blade Runner 2049,2017,SciFi,164,8.0,Denis Villeneuve,dystopia;ai;identity
+25,Get Out,2017,Horror,104,7.8,Jordan Peele,racism;twist;psychological
+26,Shutter Island,2010,Mystery,138,8.2,Martin Scorsese,psychological;twist;detective
+27,The Conjuring,2013,Horror,112,7.5,James Wan,haunted;supernatural;family
+28,La La Land,2016,Romance,128,8.0,Damien Chazelle,music;love;dream
+29,Titanic,1997,Romance,195,7.9,James Cameron,love;disaster;history
+30,Knives Out,2019,Mystery,130,7.9,Rian Johnson,detective;family;whodunit
