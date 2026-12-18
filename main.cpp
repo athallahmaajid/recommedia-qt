@@ -4,8 +4,13 @@
 
 int main(int argc, char* argv[])
 {
-	QApplication a(argc, argv);
-	MainWindow w;
-	w.show();
-	return QCoreApplication::exec();
+	QApplication app(argc, argv);
+	app.setApplicationName("recommedia");
+	app.setApplicationDisplayName("recommedia");
+	app.setOrganizationName("recommedia");
+
+	MainWindow window;
+	window.show();
+
+	return app.exec();
 }
