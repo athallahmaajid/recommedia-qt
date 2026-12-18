@@ -4,28 +4,44 @@
 #include <QVector>
 
 // ============================================================================
-// Stack (LIFO) untuk riwayat tontonan.
+// Stack (LIFO) untuk riwayat tontonan, diimplementasikan manual dengan
+// linked list node (bukan container jadi).
 //
 // Elemen terakhir yang di-push adalah film yang paling baru ditonton dan
 // berada di posisi paling atas stack (items().last()).
 // ============================================================================
 class WatchHistory
 {
-      public:
-	void push(int filmId);
-	bool pop(int& filmId);
+    public:
+    WatchHistory();
+    ~WatchHistory();
 
-	int size() const;
-	bool isEmpty() const;
-	bool contains(int filmId) const;
+    // Node dimiliki penuh oleh stack ini, jadi copy dilarang
+    // agar tidak terjadi double-free.
+    WatchHistory(const WatchHistory&) = delete;
+    WatchHistory& operator=(const WatchHistory&) = delete;
 
-	// Urutan kronologis: indeks terakhir = paling baru ditonton.
-	QVector<int> items() const;
+    void push(int filmId);
+    bool pop(int& filmId);
 
-	void clear();
+    int size() const;
+    bool isEmpty() const;
+    bool contains(int filmId) const;
 
-      private:
-	QVector<int> m_data;
+    // Urutan kronologis: indeks terakhir = paling baru ditonton.
+    QVector<int> items() const;
+
+    void clear();
+
+    private:
+    struct Node {
+	int filmId;
+	Node* next = nullptr;
+    };
+
+    // m_top menunjuk tontonan paling baru (puncak stack).
+    Node* m_top = nullptr;
+    int m_size = 0;
 };
 
 #endif // WATCH_HISTORY_H
